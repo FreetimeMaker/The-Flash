@@ -59,6 +59,9 @@ body {
     max-width: 100%;
     max-height: none;
     height: auto;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    object-position: center;
     border-width: clamp(3px, 0.6vw, 7px);
 }
 
